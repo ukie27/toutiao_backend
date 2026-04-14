@@ -1,0 +1,16 @@
+# Python 虚拟环境
+venv/
+
+# Python 编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 编辑器配置
+.idea/
+.vscode/
+*.swp
+
+# 环境变量
+.env
+.venv
